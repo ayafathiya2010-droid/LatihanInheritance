@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LatihanInheritance")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0da0da3bd2dee027d76ab4e53a09c8b0c1c33ce0")]
 [assembly: System.Reflection.AssemblyProductAttribute("LatihanInheritance")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LatihanInheritance")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

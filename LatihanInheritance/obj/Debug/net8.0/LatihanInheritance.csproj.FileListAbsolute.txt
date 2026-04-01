@@ -1,0 +1,15 @@
+C:\Users\LOQ\OneDrive\Documents\tugas tugas\LatihanInheritance\LatihanInheritance\obj\Debug\net8.0\LatihanInheritance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LOQ\OneDrive\Documents\tugas tugas\LatihanInheritance\LatihanInheritance\obj\Debug\net8.0\LatihanInheritance.AssemblyInfoInputs.cache
+C:\Users\LOQ\OneDrive\Documents\tugas tugas\LatihanInheritance\LatihanInheritance\obj\Debug\net8.0\LatihanInheritance.AssemblyInfo.cs
+C:\Users\LOQ\OneDrive\Documents\tugas tugas\LatihanInheritance\LatihanInheritance\obj\Debug\net8.0\LatihanInheritance.csproj.CoreCompileInputs.cache
+C:\Users\LOQ\OneDrive\Documents\tugas tugas\LatihanInheritance\LatihanInheritance\obj\Debug\net8.0\LatihanInheritance.sourcelink.json
+C:\Users\LOQ\OneDrive\Documents\tugas tugas\LatihanInheritance\LatihanInheritance\bin\Debug\net8.0\LatihanInheritance.exe
+C:\Users\LOQ\OneDrive\Documents\tugas tugas\LatihanInheritance\LatihanInheritance\bin\Debug\net8.0\LatihanInheritance.deps.json
+C:\Users\LOQ\OneDrive\Documents\tugas tugas\LatihanInheritance\LatihanInheritance\bin\Debug\net8.0\LatihanInheritance.runtimeconfig.json
+C:\Users\LOQ\OneDrive\Documents\tugas tugas\LatihanInheritance\LatihanInheritance\bin\Debug\net8.0\LatihanInheritance.dll
+C:\Users\LOQ\OneDrive\Documents\tugas tugas\LatihanInheritance\LatihanInheritance\bin\Debug\net8.0\LatihanInheritance.pdb
+C:\Users\LOQ\OneDrive\Documents\tugas tugas\LatihanInheritance\LatihanInheritance\obj\Debug\net8.0\LatihanInheritance.dll
+C:\Users\LOQ\OneDrive\Documents\tugas tugas\LatihanInheritance\LatihanInheritance\obj\Debug\net8.0\refint\LatihanInheritance.dll
+C:\Users\LOQ\OneDrive\Documents\tugas tugas\LatihanInheritance\LatihanInheritance\obj\Debug\net8.0\LatihanInheritance.pdb
+C:\Users\LOQ\OneDrive\Documents\tugas tugas\LatihanInheritance\LatihanInheritance\obj\Debug\net8.0\LatihanInheritance.genruntimeconfig.cache
+C:\Users\LOQ\OneDrive\Documents\tugas tugas\LatihanInheritance\LatihanInheritance\obj\Debug\net8.0\ref\LatihanInheritance.dll
